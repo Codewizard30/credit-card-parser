@@ -1,0 +1,133 @@
+{
+  "AMERICAN EXPRESS.pdf": {
+    "cardholder_name": "Shraddha Gupta",
+    "account_number": "4598",
+    "card_type": "Chase Sapphire P referred",
+    "statement_period": {
+      "start_date": "15 Sep 2025",
+      "end_date": "14 Oct 2025"
+    },
+    "payment_due_date": "28 Oct 2025",
+    "total_balance": 111565.0,
+    "minimum_payment": 2219.0,
+    "transactions": [],
+    "provider": "american_express",
+    "file_name": "AMERICAN EXPRESS.pdf"
+  },
+  "axis_credit.pdf": {
+    "error": "Could not extract sufficient text from PDF",
+    "provider": "unknown"
+  },
+  "hdfc.pdf": {
+    "cardholder_name": "Rahul Mehta",
+    "account_number": "3421",
+    "card_type": "Regalia Gold",
+    "statement_period": {
+      "start_date": "10/09/2025",
+      "end_date": "09/10/2025"
+    },
+    "payment_due_date": "25/10/2025",
+    "total_balance": 67455.0,
+    "minimum_payment": 3370.0,
+    "transactions": [
+      {
+        "date": "10/09/2025",
+        "description": "Opening Balance  — — Rs. 51,000.00",
+        "amount": 0.0
+      },
+      {
+        "date": "12/09/2025",
+        "description": "",
+        "amount": 51745.0
+      },
+      {
+        "date": "15/09/2025",
+        "description": "Amazon.in Purchase  Rs. 2,980.00  — Rs. 54,725.00 18/09/25  Big Bazaar Shopping  Rs. 3,560.00  —  Rs. 58,285",
+        "amount": 0.0
+      },
+      {
+        "date": "22/09/2025",
+        "description": "Payment Received  — Rs. 5,000.00  Rs. 53,285.00",
+        "amount": 0.0
+      },
+      {
+        "date": "25/09/2025",
+        "description": "",
+        "amount": 53575.0
+      },
+      {
+        "date": "28/09/2025",
+        "description": "",
+        "amount": 53455.0
+      },
+      {
+        "date": "02/10/2025",
+        "description": " 05/10/25  Flipkart Order  Rs. 10,200  — Rs. 67,455",
+        "amount": 57255.0
+      }
+    ],
+    "provider": "hdfc",
+    "file_name": "hdfc.pdf"
+  },
+  "ICICI CREDIT CARD STATEMENT.pdf": {
+    "cardholder_name": "Neha Sharma",
+    "account_number": "2784",
+    "card_type": "Coral Credit Card",
+    "statement_period": {
+      "start_date": "Sep 5, 2025",
+      "end_date": "Sep 5, 2025"
+    },
+    "payment_due_date": "Oct 20, 2025",
+    "total_balance": 654.2,
+    "minimum_payment": 33.0,
+    "transactions": [
+      {
+        "date": "Sep 07, 2025",
+        "description": "Swiggy",
+        "amount": 4.5
+      },
+      {
+        "date": "Sep 10, 2025",
+        "description": "Amazon Prime",
+        "amount": 14.99
+      },
+      {
+        "date": "Sep 12, 2025",
+        "description": "Reliance Smart",
+        "amount": 27.5
+      },
+      {
+        "date": "Sep 26, 2025",
+        "description": "Nykaa Order",
+        "amount": 33.0
+      },
+      {
+        "date": "Oct 01, 2025",
+        "description": "Electricity Bill",
+        "amount": 94.21
+      },
+      {
+        "date": "Oct 04, 2025",
+        "description": "Interest",
+        "amount": 8.0
+      }
+    ],
+    "provider": "icici",
+    "file_name": "ICICI CREDIT CARD STATEMENT.pdf"
+  },
+  "SBI CREDIT CARD STATEMENT.pdf": {
+    "cardholder_name": "Arjun Verma",
+    "account_number": "5981",
+    "card_type": "SimplySAVE SBI Card",
+    "statement_period": {
+      "start_date": "Not Found",
+      "end_date": "Not Found"
+    },
+    "payment_due_date": "Not Found",
+    "total_balance": 82745.0,
+    "minimum_payment": 4140.0,
+    "transactions": [],
+    "provider": "sbi",
+    "file_name": "SBI CREDIT CARD STATEMENT.pdf"
+  }
+}
